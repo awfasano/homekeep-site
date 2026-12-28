@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home maintenance reminder calculator and calendar | HomeKeep</title>
+<meta name="description" content="Enter your last service date and a maintenance interval to find the next due date. Save a free calendar reminder for filters, appliances and other jobs.">
+<meta name="apple-itunes-app" content="app-id=6760328977">
+<link rel="canonical" href="https://awfasano.github.io/homekeep-site/resources/maintenance-reminder-calculator.html">
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/resources.css">
+<link rel="icon" href="../assets/app-icon.png">
+<style>
+.hero{padding-bottom:26px}.hero h1{font-size:clamp(2.1rem,5vw,3.55rem)}.hero .lede{font-size:1.1rem}
+.setup{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin-bottom:40px}
+.setup section,.setup form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3.2vw,38px);min-width:0}
+.setup h2{font-size:1.38rem;letter-spacing:-.03em;margin-bottom:16px}
+.setup label{font-weight:650;display:block;margin-top:14px;min-width:0}
+.setup input,.setup select{box-sizing:border-box;display:block;width:100%;max-width:100%;min-width:0;color:var(--ink);background:var(--bg);font:inherit;font-weight:450;border-radius:10px;border:1px solid var(--line);padding:10px;margin-top:5px;min-height:48px}
+.interval{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:14px}
+.setup .note{font-size:.96rem;color:var(--muted);margin:16px 0 0}.date{font-weight:740;letter-spacing:-.035em;font-size:clamp(1.8rem,3.2vw,2.65rem);line-height:1.22}
+#status{margin:12px 0 24px}#download[hidden]{display:none}.check-section p{max-width:760px;margin-bottom:16px}.check-section a{text-decoration:underline}
+@media(max-width:760px){.setup{grid-template-columns:1fr}.setup section{scroll-margin-top:30px}.hero{padding-top:28px}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><nav aria-label="Main" class="wrap site-nav"><a class="brand" href="../"><img alt="" height="36" src="../assets/app-icon.png" width="36"/>HomeKeep</a><div class="nav-links"><a href="../resources/">Free checklists</a><a href="../resources/partners.html">For professionals</a><a href="../support.html">Support</a></div><a class="button compact" href="https://apps.apple.com/app/apple-store/id6760328977?pt=121042041&amp;ct=homekeepweb&amp;mt=8">Get the app <span aria-hidden="true">↗</span></a></nav></header>
+<main id="main" class="wrap">
+<section class="hero"><span class="eyebrow">FREE HOMEOWNER TOOL</span><h1>When is the next service due?</h1>
+<p class="lede">Start with the date you last finished a job. Choose the interval from your appliance manual or service plan, then save the next date to your calendar.</p></section>
+<noscript>Enable JavaScript to calculate a date and save a calendar event, or use the printable tracker below.</noscript>
+<div class="setup">
+<form id="planner"><h2>Maintenance details</h2>
+<label>Task<select id="job"><option>Check the furnace filter</option><option>Check the water filter</option><option>Clean the dishwasher filter</option><option>Schedule appliance service</option><option>Review home maintenance</option></select></label>
+<label>Last completed<input id="last" type="date" min="1900-01-01" required></label>
+<div class="interval"><label>Repeat every<input id="every" type="number" min="1" max="999" value="3" required></label>
+<label>Unit<select id="unit"><option>Months</option><option>Weeks</option><option>Days</option><option>Years</option></select></label></div>
+<p class="note">Three months is an example. Use the interval for your equipment. This calculator works in your browser without sending your entries anywhere.</p></form>
+<section><h2>Next due date</h2><div aria-live="polite" aria-atomic="true"><p class="date" id="due"></p><p id="status"></p></div>
+<a class="button" id="download" download="home-maintenance.ics" hidden>Save calendar event</a>
+<p class="note" id="instructions" hidden>Open the .ics file in your calendar and confirm the event. It adds one all-day entry with a suggested alert the day before. Check your calendar’s alert settings after importing.</p></section>
+</div>
+<section class="check-section"><h2>Count from the day the work was done.</h2>
+<p>If you changed a filter on January 31 and picked one month, your next date is the last day of February. Picking 30 days gives a different result. If the date has already passed, the calculator shows the overdue job instead of silently skipping it.</p>
+<p>Keep the filter size, model number and last service date together on a <a href="appliance-warranty-maintenance-tracker.html">printable appliance record</a>. Check the <a href="../hvac-furnace-filter-change-reminder.html">filter reminder guide</a> for a worked example.</p></section>
+<section class="app-callout"><span class="eyebrow">HOMEKEEP FOR IPHONE, IPAD AND MAC</span><h2>Keep the next date with your service history.</h2><p>Set up the task in HomeKeep for recurring reminders, saved checklist progress and appliance records. The calendar file is separate from the app.</p><a class="button" href="https://apps.apple.com/app/apple-store/id6760328977?pt=121042041&amp;ct=homekeepweb&amp;mt=8">View HomeKeep on the App Store</a></section></main><footer class="site-footer"><div class="wrap"><p>HomeKeep<br/><span>Make room for the rest of life.</span></p><nav aria-label="Footer"><a href="../resources/">Free checklists</a><a href="../press.html">Press kit</a><a href="../support.html">Support</a><a href="../privacy-policy.html">Privacy</a><a href="../terms-of-service.html">Terms</a></nav><div class="more-apps"><strong><a href="https://awfasano.github.io/">More apps by Anthony Fasano</a></strong><a href="https://awfasano.github.io/tvremote/">TV Remote</a><a href="https://awfasano.github.io/sendsmall/">SendSmall</a><a href="https://awfasano.github.io/returnready/">ReturnReady</a><a href="https://awfasano.github.io/pdfready/">PDFReady</a><a href="https://awfasano.github.io/shareclean/">ShareClean</a></div><small>© 2026 HomeKeep</small></div></footer>
+<script src="../assets/maintenance-date.js"></script></body></html>
